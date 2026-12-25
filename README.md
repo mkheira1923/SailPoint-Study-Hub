@@ -9,11 +9,13 @@ Interactive study hub for **both** SailPoint engineer certifications, in one sel
 
 ## What's in it
 
-- **498 practice questions** — 243 IdentityIQ, 255 ISC — every one with an explanation and a source
+- **522 practice questions** - 255 IdentityIQ, 267 ISC — every one with an explanation and a source
+- **24 engineering scenarios** split equally across the two tracks. Open Practice or DOMC Drill to work through one track. Answer explanations link to SailPoint documentation, with developer discussions for context where relevant.
 - **309 flashcards** across all seventeen domains
 - **195 field review items** — topics recalled straight after sitting both exams, reconstructed as questions with the answer worked out and tagged by confidence (138 ISC, 57 IdentityIQ)
 - **DOMC drill** — practice with the exam format. One option at a time, in random order, yes or no, no going back
 - **Timed mock exams** — 66 questions in 90 minutes for IdentityIQ and 73 in 120 minutes for ISC. The conventional mock uses the published maximums. Domain allocation is based on objective counts and the 70% practice target is local to this hub.
+- **Combined practice** in Mock Exam offers Mixed scenarios (24 questions, 36 minutes) and Both exams (139 questions, 210 minutes). These are custom study sessions. Review by product and domain, check the rationale for any answer and retry just the misses. Each format has its own best score. Retries update question history only.
 - **Study pages per domain** — key facts, the traps that cost marks, and the exact UI paths, object names, log files and commands
 - **Global search** — press `/` anywhere to search all indexed items: questions, flashcards, review items, study notes, glossary, bridge and reference tables
 - **Targeted practice** — retry what you missed, work through what you starred, or drill only what you have not seen
@@ -70,7 +72,7 @@ That changes how you should study, so the hub includes a dedicated DOMC drill mo
 
 ## Sources
 
-Built from SailPoint's published exam study guides, the public product documentation at `documentation.sailpoint.com`, the developer documentation at `developer.sailpoint.com`, the Compass technical whitepapers, the IdentityIQ 8.5 release notes, and SailPoint's own course material. Every source is listed in the app with a note on what it contributed.
+Built from SailPoint's published exam study guides, the public product documentation at `documentation.sailpoint.com`, the developer documentation at `developer.sailpoint.com`, the Compass technical whitepapers, the IdentityIQ 8.5 release notes, and SailPoint's own course material. See the reference list and individual answer links in the app. The new scenarios use product and developer documentation for answer keys. Forum discussions provide examples of implementation problems.
 
 The **Field Review** section is different in kind: it reconstructs topics recalled immediately after sitting both exams. Every item carries a confidence tag —
 
