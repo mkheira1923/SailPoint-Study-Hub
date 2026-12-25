@@ -9,13 +9,13 @@ Interactive study hub for **both** SailPoint engineer certifications, in one sel
 
 ## What's in it
 
-- **482 practice questions** — 235 IdentityIQ, 247 ISC — every one with an explanation and a source
-- **297 flashcards** across all seventeen domains
+- **498 practice questions** — 243 IdentityIQ, 255 ISC — every one with an explanation and a source
+- **309 flashcards** across all seventeen domains
 - **195 field review items** — topics recalled straight after sitting both exams, reconstructed as questions with the answer worked out and tagged by confidence (138 ISC, 57 IdentityIQ)
-- **DOMC drill** — the real exam format. One option at a time, in random order, yes or no, no going back
-- **Timed mock exams** — 60 questions in 90 minutes per exam, drawn in proportion to each blueprint's objective weighting
+- **DOMC drill** — practice with the exam format. One option at a time, in random order, yes or no, no going back
+- **Timed mock exams** — 66 questions in 90 minutes for IdentityIQ and 73 in 120 minutes for ISC. The conventional mock uses the published maximums. Domain allocation is based on objective counts and the 70% practice target is local to this hub.
 - **Study pages per domain** — key facts, the traps that cost marks, and the exact UI paths, object names, log files and commands
-- **Global search** — press `/` anywhere to search all 1685 indexed items: questions, flashcards, review items, study notes, glossary, bridge and reference tables
+- **Global search** — press `/` anywhere to search all indexed items: questions, flashcards, review items, study notes, glossary, bridge and reference tables
 - **Targeted practice** — retry what you missed, work through what you starred, or drill only what you have not seen
 - **IdentityIQ ↔ ISC bridge** — 33 concept mappings for anyone crossing between the two products
 - **14 reference tables** — every transform operation, every rule type and where it runs, ISC numbers and limits, VA toolbox commands and expected connectivity responses, ISC search syntax, IdentityIQ predefined tasks and rule signatures, scoping in depth, and the certification content rules
@@ -25,7 +25,9 @@ Interactive study hub for **both** SailPoint engineer certifications, in one sel
 
 ### SailPoint Certified IdentityIQ Engineer
 
-Seven subject areas, 50 objectives. 90 minutes, DOMC format. The seven areas correspond to the score report you receive immediately after the exam.
+[SailPoint preparation guide](https://community.sailpoint.com/knowledge/SailPoint-Certified-IdentityIQ-Engineer-Exam-Prep-Guide)
+
+Seven subject areas, 50 objectives. Up to 66 DOMC questions in 90 minutes. The seven areas correspond to the score report you receive immediately after the exam.
 
 | # | Subject area | Objectives |
 |---|---|---|
@@ -40,7 +42,9 @@ Seven subject areas, 50 objectives. 90 minutes, DOMC format. The seven areas cor
 
 ### SailPoint Certified Identity Security Engineer
 
-Ten domains, 70 objectives. 90 minutes, DOMC format. USD 400, two attempts included, 364 days to schedule, minimum one year of hands-on experience expected.
+[SailPoint preparation guide](https://community.sailpoint.com/knowledge/Identity-Security-Engineer-Exam-Prep-Guide)
+
+Ten domains, 70 objectives. Up to 73 DOMC questions in 120 minutes. Both exams allow two attempts and can end early.
 
 | # | Domain | Objectives |
 |---|---|---|
@@ -56,13 +60,13 @@ Ten domains, 70 objectives. 90 minutes, DOMC format. USD 400, two attempts inclu
 | 10 | Rules and Transforms | 4 |
 | | **Total** | **70** |
 
-Both blueprints are reproduced verbatim on the Blueprint page and every question is tagged to its objective.
+The Blueprint tab summarizes the published objectives. Launch Practice or DOMC from any of the 120 objectives across the two tracks.
 
 ## A note on the format
 
 Both exams use **Discrete Option Multiple Choice**. You are not shown four options and asked which is right. You are shown options **one at a time, in random order**, and asked **yes** or **no** to each. There is no back, no skip, no review, and no changing an answer.
 
-That changes how you should study, so the hub includes a dedicated DOMC drill mode alongside the conventional multiple-choice practice. The single most useful habit it trains: **judge the statement in front of you**. An option that is true but incomplete is still true — reject only what is actually wrong.
+That changes how you should study, so the hub includes a dedicated DOMC drill mode alongside the conventional multiple-choice practice. The single most useful habit it trains: **judge the statement in front of you**. Consider all conditions in the prompt. The drill gives feedback after each question and uses practice scoring.
 
 ## Sources
 
